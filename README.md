@@ -1,9 +1,5 @@
-# NLP at NAISS
+# Moved to Foundation Models at NAISS
 
-Website for the national lab for language technology at NAISS, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll, with Johan Boye as co-lead.
+This site has moved to **[BirgerMoell/foundation-naiss](https://github.com/BirgerMoell/foundation-naiss)**:
 
-Live site: https://birgermoell.github.io/nlp-naiss/
-
-Plain static HTML, CSS and JavaScript, no build step. Papers and theses live in `assets/data.js`; people and text are in `index.html`.
-
-Paper and thesis lists are compiled from public KTH pages, DiVA and Google Scholar.
+- Live site: https://birgermoell.github.io/foundation-naiss/
